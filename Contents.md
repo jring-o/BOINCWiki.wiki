@@ -2,7 +2,7 @@
 ## BOINC concepts and features[](https://boinc.berkeley.edu/trac/wiki/ProjectMain#BOINCconceptsandfeatures "Link to this section")
 
 -   Computing model
-    -   [Basic concepts](https://boinc.berkeley.edu/trac/wiki/BasicConcepts)
+    -   [[Basic concepts]]
     -   [Platforms](https://boinc.berkeley.edu/trac/wiki/BoincPlatforms)
     -   [Applications and versions](https://boinc.berkeley.edu/trac/wiki/AppVersion)
     -   [Jobs](https://boinc.berkeley.edu/trac/wiki/JobIn)
