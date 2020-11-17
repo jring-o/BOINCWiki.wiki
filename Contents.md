@@ -3,7 +3,7 @@
 
 -   Computing model
     -   [[Basic concepts]]
-    -   [Platforms](https://boinc.berkeley.edu/trac/wiki/BoincPlatforms)
+    -   [[Platforms]]
     -   [Applications and versions](https://boinc.berkeley.edu/trac/wiki/AppVersion)
     -   [Jobs](https://boinc.berkeley.edu/trac/wiki/JobIn)
     -   [Jobs and data](https://boinc.berkeley.edu/trac/wiki/DataFlow)
