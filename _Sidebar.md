@@ -11,6 +11,7 @@
 - [[Locality Scheduling]]
 - [[Trickle Messages]]
 ## Data Management
-- [[File and File References]]
+- [[Files and File References]]
 - [[File Compression]]
 - [[Explicit Client File Management]]
+# Developing Work Applications
