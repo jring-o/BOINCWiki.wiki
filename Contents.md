@@ -4,17 +4,17 @@
 -   Computing model
     -   [[Basic concepts]]
     -   [[Platforms]]
-    -   [Applications and versions](https://boinc.berkeley.edu/trac/wiki/AppVersion)
-    -   [Jobs](https://boinc.berkeley.edu/trac/wiki/JobIn)
-    -   [Jobs and data](https://boinc.berkeley.edu/trac/wiki/DataFlow)
-    -   [Redundancy and errors](https://boinc.berkeley.edu/trac/wiki/JobReplication)
-    -   [Work distribution](https://boinc.berkeley.edu/trac/wiki/WorkDistribution)
-    -   [Locality scheduling](https://boinc.berkeley.edu/trac/wiki/LocalityScheduling)
-    -   [Trickle messages](https://boinc.berkeley.edu/trac/wiki/TrickleMessages)
+    -   [[Applications and Versions]]
+    -   [[Jobs]]
+    -   [[Jobs and data]]
+    -   [[Redundancy and errors]]
+    -   [[Work distribution]]
+    -   [[Locality scheduling]]
+    -   [[Trickle messages]]
 -   Data management
-    -   [Files and file references](https://boinc.berkeley.edu/trac/wiki/BoincFiles)
-    -   [File compression](https://boinc.berkeley.edu/trac/wiki/FileCompression)
-    -   [Explicit client file management](https://boinc.berkeley.edu/trac/wiki/PhysicalFileManagement)
+    -   [[Files and file references]]
+    -   [[File compression]]
+    -   [[Explicit client file management]]
 
 ## Developing BOINC applications[](https://boinc.berkeley.edu/trac/wiki/ProjectMain#DevelopingBOINCapplications "Link to this section")
 
