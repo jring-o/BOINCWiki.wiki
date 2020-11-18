@@ -27,13 +27,13 @@
     -   [[API for native apps]]
     -   [[Cross-platform utility functions]]
 -   Special types of applications
-    -   [Multicore applications](https://boinc.berkeley.edu/trac/wiki/AppMultiThread)
-        -   [OpenCL CPU applications](https://boinc.berkeley.edu/trac/wiki/OpenclCpu)
-    -   [Applications that use GPUs](https://boinc.berkeley.edu/trac/wiki/AppCoprocessor)
-        -   [CUDA applications](https://boinc.berkeley.edu/trac/wiki/CudaApps)
-        -   [OpenCL applications](https://boinc.berkeley.edu/trac/wiki/OpenclApps)
-    -   [Non-CPU-intensive applications](https://boinc.berkeley.edu/trac/wiki/NonCpuIntensive)
-    -   [MPI applications](https://boinc.berkeley.edu/trac/wiki/MpiApps)
+    -   [[Multicore applications]]
+        -   [[OpenCL CPU applications]]
+    -   [[Applications that use GPUs]]
+        -   [[CUDA applications]]
+        -   [[OpenCL applications]]
+    -   [[Non-CPU-intensive applications]]
+    -   [[MPI applications]]
 -   Specialized APIs
     -   [Startup and status data](https://boinc.berkeley.edu/trac/wiki/StatusApi)
     -   [Diagnostics](https://boinc.berkeley.edu/trac/wiki/DiagnosticsApi)
