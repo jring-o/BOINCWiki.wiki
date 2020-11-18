@@ -16,7 +16,8 @@
 - [[Explicit Client File Management]]
 # Developing Work Applications
 ## [[Overview]]
-   - [[The BOINC Wrapper]]
-   - [[Apps That Run In VirtualBox Virtual Machines]]
-   - [[Apps That Run In Docker Containers]]
-   - [[Example Applications]]
+- [[The BOINC Wrapper]]
+- [[Apps That Run In VirtualBox Virtual Machines]]
+- [[Apps That Run In Docker Containers]]
+- [[Example Applications]]
+## Basic APIs
