@@ -23,3 +23,6 @@
 ## Basic APIs
 - [[API for Native Apps]]
 - [[Cross-platform Utility Functions]]
+## Special Types of Applications
+- [[Multicore Applications]]
+   - [[OpenCL CPU Applications]]
