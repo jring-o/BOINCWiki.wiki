@@ -26,3 +26,9 @@
 ## Special Types of Applications
 - [[Multicore Applications]]
    - [[OpenCL CPU Applications]]
+- [[Applications that use GPUs]]
+   - [[CUDA Applications]]
+   - [[OpenCL Applications]]
+- [[Non-CPU-intensive Applications]]
+- [[MPI Applications]]
+## Specialized APIs
