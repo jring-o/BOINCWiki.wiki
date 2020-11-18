@@ -24,7 +24,7 @@
     -   [[Apps that run in Docker containers]]
     -   [[Example applications]]
 -   Basic APIs
-    -   [API for native apps](https://boinc.berkeley.edu/trac/wiki/BasicApi)
+    -   [[API for native apps]]
     -   [Cross-platform utility functions](https://boinc.berkeley.edu/trac/wiki/AppDev)
 -   Special types of applications
     -   [Multicore applications](https://boinc.berkeley.edu/trac/wiki/AppMultiThread)
