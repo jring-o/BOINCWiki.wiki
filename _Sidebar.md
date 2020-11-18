@@ -22,3 +22,4 @@
 - [[Example Applications]]
 ## Basic APIs
 - [[API for Native Apps]]
+- [[Cross-platform Utility Functions]]
