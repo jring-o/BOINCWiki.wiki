@@ -25,7 +25,7 @@
     -   [[Example applications]]
 -   Basic APIs
     -   [[API for native apps]]
-    -   [Cross-platform utility functions](https://boinc.berkeley.edu/trac/wiki/AppDev)
+    -   [[Cross-platform utility functions]]
 -   Special types of applications
     -   [Multicore applications](https://boinc.berkeley.edu/trac/wiki/AppMultiThread)
         -   [OpenCL CPU applications](https://boinc.berkeley.edu/trac/wiki/OpenclCpu)
