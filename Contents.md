@@ -16,13 +16,13 @@
     -   [[File compression]]
     -   [[Explicit client file management]]
 
-## Developing BOINC applications[](https://boinc.berkeley.edu/trac/wiki/ProjectMain#DevelopingBOINCapplications "Link to this section")
+## Developing BOINC applications
 
--   [Overview](https://boinc.berkeley.edu/trac/wiki/AppIntro)
-    -   [The BOINC wrapper](https://boinc.berkeley.edu/trac/wiki/WrapperApp)
-    -   [Apps that run in VirtualBox virtual machines](https://boinc.berkeley.edu/trac/wiki/VboxApps)
-    -   [Apps that run in Docker containers](https://boinc.berkeley.edu/trac/wiki/BoincDocker)
-    -   [Example applications](https://boinc.berkeley.edu/trac/wiki/ExampleApps)
+-   [[Overview]]
+    -   [[The BOINC wrapper]]
+    -   [[Apps that run in VirtualBox virtual machines]]
+    -   [[Apps that run in Docker containers]]
+    -   [[Example applications]]
 -   Basic APIs
     -   [API for native apps](https://boinc.berkeley.edu/trac/wiki/BasicApi)
     -   [Cross-platform utility functions](https://boinc.berkeley.edu/trac/wiki/AppDev)
