@@ -41,3 +41,8 @@
 - [[Apps That Do Network Communication]]
 - [[API for Wrappers]]
 ### Adding Graphics
+- [[Adding Graphics to the Manager's Simple View]]
+- [[Graphics Apps]]
+- [[Using OpenGL]]
+- [[Using HTML]]
+### Customized Scheduling
