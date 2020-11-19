@@ -32,3 +32,10 @@
 - [[Non-CPU-intensive Applications]]
 - [[MPI Applications]]
 ## Specialized APIs
+- [[Startup and Status Data]]
+- [[Diagnostics]]
+- [[Trickle Message API]]
+- [[Intermediate Upload]]
+- [[Apps That Do Network Communication]]
+- [[API for Wrappers]]
+## Adding Graphics
