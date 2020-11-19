@@ -191,3 +191,10 @@
 ## Unsupported software[](https://boinc.berkeley.edu/trac/wiki/ProjectMain#Unsupportedsoftware "Link to this section")
 
 -   [RBoinc remote job submission](https://boinc.berkeley.edu/trac/wiki/RemoteJob)
+
+## Credits
+- David Anderson
+- Christian Beer
+- Nicolás Alvarez
+- Lee Carre
+- Rytis
