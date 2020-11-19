@@ -1,3 +1,4 @@
+# [[Contributing to BOINC]]
 # Technical Documentation
 [[Contents]]
 ## BOINC concepts and features
