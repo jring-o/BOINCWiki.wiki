@@ -11,20 +11,20 @@
 - [[Work Distribution]]
 - [[Locality Scheduling]]
 - [[Trickle Messages]]
-## Data Management
+### Data Management
 - [[Files and File References]]
 - [[File Compression]]
 - [[Explicit Client File Management]]
-# Developing Work Applications
-## [[Overview]]
+## Developing Work Applications
+### [[Overview]]
 - [[The BOINC Wrapper]]
 - [[Apps That Run In VirtualBox Virtual Machines]]
 - [[Apps That Run In Docker Containers]]
 - [[Example Applications]]
-## Basic APIs
+### Basic APIs
 - [[API for Native Apps]]
 - [[Cross-platform Utility Functions]]
-## Special Types of Applications
+### Special Types of Applications
 - [[Multicore Applications]]
    - [[OpenCL CPU Applications]]
 - [[Applications that use GPUs]]
@@ -32,11 +32,11 @@
    - [[OpenCL Applications]]
 - [[Non-CPU-intensive Applications]]
 - [[MPI Applications]]
-## Specialized APIs
+### Specialized APIs
 - [[Startup and Status Data]]
 - [[Diagnostics]]
 - [[Trickle Message API]]
 - [[Intermediate Upload]]
 - [[Apps That Do Network Communication]]
 - [[API for Wrappers]]
-## Adding Graphics
+### Adding Graphics
