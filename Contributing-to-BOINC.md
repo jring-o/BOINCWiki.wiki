@@ -51,3 +51,7 @@ See https://boinc.berkeley.edu/trac/wiki/CodingStyle
 Thanks! :heart:
 
 BOINC Team
+
+## Credits
+- Kevin Reed
+- Jon
