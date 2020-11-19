@@ -1,5 +1,3 @@
-[Slack](https://join.slack.com/t/boincworkspace/shared_invite/enQtNzA3MTQ4NDA0Njc4LTM4NTEyZTY1MWEwZjAyNTVmOTg3NDA2NjVjZDQzMWQ3NmFjYTc4MTNkNTEyNjRkOTQ4MWU5Nzk3NzRhNTg0NDI)
-
 # Contributing to BOINC
 :+1: First off, thank you for taking the time to contribute! It's people like you that make BOINC such a great tool. :+1:
 
