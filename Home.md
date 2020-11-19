@@ -1,3 +1,5 @@
+# [Technical Documentation](Contents)
+
 # Contributing to BOINC
 :+1: First off, thank you for taking the time to contribute! It's people like you that make BOINC such a great tool. :+1:
 
