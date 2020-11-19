@@ -42,10 +42,10 @@
     -   [[Apps that do network communication]]
     -   [[API for wrappers]]
 -   Adding graphics
-    -   [Adding graphics to the manager's simple view](https://boinc.berkeley.edu/trac/wiki/ProjectSkin)
-    -   [Graphics apps](https://boinc.berkeley.edu/trac/wiki/GraphicsApps)
-    -   [Using OpenGL](https://boinc.berkeley.edu/trac/wiki/GraphicsApi)
-    -   [Using HTML](https://boinc.berkeley.edu/trac/wiki/GraphicsHtml)
+    -   [[Adding graphics to the manager's simple view]]
+    -   [[Graphics apps]]
+    -   [[Using OpenGL]]
+    -   [[Using HTML]]
 -   Customized scheduling
     -   [Plan classes](https://boinc.berkeley.edu/trac/wiki/AppPlan)
         -   [Specifying plan classes in XML](https://boinc.berkeley.edu/trac/wiki/AppPlanSpec)
