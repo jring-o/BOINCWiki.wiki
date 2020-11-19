@@ -1,6 +1,7 @@
+# Technical Documentation
 [[Contents]]
-# BOINC concepts and features
-## Computing model
+## BOINC concepts and features
+### Computing model
 - [[Basic Concepts]]
 - [[Platforms]]
 - [[Applications and Versions]]
