@@ -35,12 +35,12 @@
     -   [[Non-CPU-intensive applications]]
     -   [[MPI applications]]
 -   Specialized APIs
-    -   [Startup and status data](https://boinc.berkeley.edu/trac/wiki/StatusApi)
-    -   [Diagnostics](https://boinc.berkeley.edu/trac/wiki/DiagnosticsApi)
-    -   [Trickle messages](https://boinc.berkeley.edu/trac/wiki/TrickleApi)
-    -   [Intermediate upload](https://boinc.berkeley.edu/trac/wiki/IntermediateUpload)
-    -   [Apps that do network communication](https://boinc.berkeley.edu/trac/wiki/NetworkApps)
-    -   [API for wrappers](https://boinc.berkeley.edu/trac/wiki/OptionsApi)
+    -   [[Startup and status data]]
+    -   [[Diagnostics]]
+    -   [[Trickle message API]]
+    -   [[Intermediate upload]]
+    -   [[Apps that do network communication]]
+    -   [[API for wrappers]]
 -   Adding graphics
     -   [Adding graphics to the manager's simple view](https://boinc.berkeley.edu/trac/wiki/ProjectSkin)
     -   [Graphics apps](https://boinc.berkeley.edu/trac/wiki/GraphicsApps)
